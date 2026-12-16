@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "3AM status: OPERATIONAL. Incident: on-call engineer down. Severity: critical. Root cause: sleep. Mitigation: coffee, ETA unknown."
+ENTRY = "3AM status: ALL SYSTEMS OPERATIONAL. Incident: on-call engineer down. Severity: critical. Root cause: sleep. Mitigation: coffee."
 
 
 def main() -> None:
