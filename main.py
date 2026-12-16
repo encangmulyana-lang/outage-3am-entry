@@ -1,19 +1,13 @@
-#!/usr/bin/env python3
-"""Write the 3 A.M. outage status line to the entry file."""
-
 import os
 from pathlib import Path
 
-ENTRY = (
-    "3 A.M. status: production is down, we're awake so you don't have to be. "
-    "Engineers are on it, data is safe, next update in 30 min."
-)
+ENTRY = "03:00 status: all systems operational. The only outage is the on-call engineer — degraded, at 4%, no charger in sight."
 
 
 def main() -> None:
-    output = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(ENTRY + "\n", encoding="utf-8")
+    output_path = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(ENTRY, encoding="utf-8")
 
 
 if __name__ == "__main__":
